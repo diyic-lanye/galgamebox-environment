@@ -1,0 +1,8 @@
+*.apk
+assets/
+_split_build/
+build/
+.gradle/
+.idea/
+local.properties
+*.iml

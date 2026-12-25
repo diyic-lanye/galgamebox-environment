@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.tyranor.environment" android:versionCode="1" android:versionName="1.80">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+  <queries>
+    <package android:name="com.winlator" />
+    <package android:name="com.tyranor.next.impacto" />
+    <package android:name="com.tyranor.next.minori" />
+    <package android:name="cyou.joiplay.runtime.renpy.v7d7d1" />
+    <package android:name="com.tyranor.runtime.renpy86" />
+    <package android:name="com.tyranor.next.age" />
+    <package android:name="com.tyranor.next.easyrpg" />
+    <package android:name="com.tyranor.next.shiinario" />
+    <package android:name="com.tyranor.next.yuris" />
+    <package android:name="cyou.joiplay.runtime.godot3" />
+    <package android:name="cyou.joiplay.runtime.godot4" />
+    <package android:name="cyou.joiplay.runtime.rpgmaker" />
+    <package android:name="cyou.joiplay.runtime.ruffle" />
+  </queries>
+  <application android:label="GalgameBox 环境包" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    <activity android:name=".MainActivity" android:exported="true">
+      <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+    </activity>
+      <provider android:name=".ApkProvider" android:authorities="com.tyranor.environment.apks" android:exported="false" android:grantUriPermissions="true" />
+  </application>
+</manifest>
+
+
